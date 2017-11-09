@@ -75,7 +75,7 @@ First of all, we need to clone the project from git
 
 then:
 
-![cloning the project](http://i.imgur.com/xUrldxP.png)
+**git clone https://github.com/villagescc/villagescc2.0.git**
 
 After cloning the project, it is recommended to create a virtualenv to install all libs required. In order to do that we should firstly install virtualenv.
 
