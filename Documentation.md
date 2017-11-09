@@ -20,7 +20,7 @@ After that run the commands:
 > sudo apt-get install postgresql-9.2  
 > sudo apt-get install postgresql-server-dev-9.2  
 > sudo apt-get install postgresql-9.2-postgis-2.2  
-> sudo apt-get install postgresql-9.2-postgis-2.2-scripts  
+> sudo apt-get install postgresql-9.2-postgis-scripts  
 
 Note: Be sure that only **postgis-2.2** is installed by using the following command:
 
