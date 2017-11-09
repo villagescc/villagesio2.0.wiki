@@ -86,6 +86,7 @@ After cloning the project, it is recommended to create a virtualenv to install a
 After activate the virtualenv we must install the required libraries. The file **“requirements.txt”** that is inside the project path will be used.
 P.S: You may need to install **python-dev** in order to run psycopg2 library
 use the command: 
+> sudo apt-get install -y build-essential  
 > sudo apt-get install python-dev  
 > cd Villagescc_new_ui/  
 > pip install -r requirements.txt  
@@ -98,24 +99,24 @@ The configuration file must be on the following path: /etc/<your_user>/.villages
 You will find a template named villages_auth.json inside the project
 The file must look like this:
 
-> {
->    "villages": {
->      "db_user": "",
->      "db_pass": "",
->      "db_name": ""
->    },
->    "ripple": {
->      "db_user": "",
->      "db_pass": "",
->      "db_name": ""
->    },
->     "mail": {
->      "mail_user": "",
->      "mail_pass": ""
->    },
->    "secret_key": "",
->    "mailchimp_apikey": ""
->  }
+> {  
+>    "villages": {  
+>      "db_user": "",  
+>      "db_pass": "",  
+>      "db_name": ""  
+>    },  
+>    "ripple": {  
+>      "db_user": "",  
+>      "db_pass": "",  
+>      "db_name": ""  
+>    },  
+>     "mail": {  
+>      "mail_user": "",  
+>      "mail_pass": ""  
+>    },  
+>    "secret_key": "",  
+>    "mailchimp_apikey": ""  
+>  }  
 
 
 After setting up the configuration file we will run Django management scripts to setup the database
