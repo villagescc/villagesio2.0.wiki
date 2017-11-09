@@ -98,24 +98,24 @@ The configuration file must be on the following path: /etc/<your_user>/.villages
 You will find a template named villages_auth.json inside the project
 The file must look like this:
 
-{
-  "villages": {
-    "db_user": "",
-    "db_pass": "",
-    "db_name": ""
-  },
-  "ripple": {
-    "db_user": "",
-    "db_pass": "",
-    "db_name": ""
-  },
-  "mail": {
-    "mail_user": "",
-    "mail_pass": ""
-  },
-  "secret_key": "",
-  "mailchimp_apikey": ""
-}
+> {
+>    "villages": {
+>      "db_user": "",
+>      "db_pass": "",
+>      "db_name": ""
+>    },
+>    "ripple": {
+>      "db_user": "",
+>      "db_pass": "",
+>      "db_name": ""
+>    },
+>     "mail": {
+>      "mail_user": "",
+>      "mail_pass": ""
+>    },
+>    "secret_key": "",
+>    "mailchimp_apikey": ""
+>  }
 
 
 After setting up the configuration file we will run Django management scripts to setup the database
