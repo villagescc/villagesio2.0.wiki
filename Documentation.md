@@ -132,7 +132,7 @@ This two files must be copied to /usr/share/GeoIP
 
 > cd /usr/share/GeoIP  
 > sudo rm *  
-> cd ~/Villagescc_new_ui/  
+> cd ~/villagescc2.0/  
 > sudo cp GeoIP.dat GeoLiteCity.dat /usr/share/GeoIP/  
 
 **IMPORTANT!!!**
